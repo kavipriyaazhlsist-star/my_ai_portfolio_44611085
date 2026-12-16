@@ -11,5 +11,5 @@
 - [1-prompt-templates/](./1-prompt-templates/README.md) — Five prompt templates with before/after versions, evaluation scores, and measured outcomes.
 - [2-ai-coding/](./2-ai-coding/bug_fix_report.md) — AI-generated code, a bug discovered during testing, root cause analysis, and the verified fix.
 - [3-productivity/](./3-productivity/productivity_samples.md) — AI-generated summary, email, and slide outline with verification notes for each.
-- [mini_project/](./mini_project/) — Individual AI mini-project implementation, dataset, test results, and improvement log ([Live Streamlit Demo](PASTE_YOUR_STREAMLIT_URL_HERE)).
-- [5-reflection.md](./5-reflection.md) — Reflection on AI strengths, failure modes, key takeaways, and future practices.https://myaiportfolio446110850-fvxn4mj4tenmruk5kydkky.streamlit.app/
+- [mini_project/](./mini_project/) — Individual AI mini-project implementation, dataset, test results, and improvement log ([Live Streamlit Demo](https://myaiportfolio446110850-fvxn4mj4tenmruk5kydkky.streamlit.app/)).
+- [5-reflection.md](./5-reflection.md) — Reflection on AI strengths, failure modes, key takeaways, and future practices.
